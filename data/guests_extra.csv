@@ -1,0 +1,6 @@
+first_name,last_name,email,phone_number,date_of_birth,country,registration_date
+"Hannah","Meyer","hannah.meyer@mail.de","+49 171 4455667","1989-07-04","Germany","2026-11-20"
+"Carlos","Mendes","carlos.mendes@mail.pt","+351 912 345678","1984-02-17","Portugal","2026-11-22"
+"Aisha","Bello","aisha.bello@mail.ng",\N,"1997-10-09","Nigeria","2026-11-25"
+"Tom","Nielsen","tom.nielsen@mail.dk","+45 20 123456","1991-05-30","Denmark","2026-11-28"
+"Leila","Haddad","leila.haddad@mail.lb","+961 3 123456","1995-01-12","Lebanon","2026-11-30"
